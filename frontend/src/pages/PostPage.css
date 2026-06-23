@@ -1,0 +1,124 @@
+.post-page {
+  padding: 48px 0 80px;
+  max-width: 700px;
+}
+
+.post-page-draft-banner {
+  background: var(--tag-bg);
+  color: var(--pencil-red);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 24px;
+}
+
+.post-page-header {
+  margin-bottom: 40px;
+}
+
+.post-page-tags {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.post-page-title {
+  font-size: 42px;
+  line-height: 1.15;
+  margin-bottom: 24px;
+}
+
+.post-page-byline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.post-page-author {
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.post-page-date {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--caption);
+}
+
+.post-page-author-actions {
+  display: flex;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--hairline-strong);
+}
+
+.post-page-content {
+  font-size: 19px;
+  line-height: 1.75;
+  color: var(--ink);
+}
+
+.post-page-content p {
+  margin-bottom: 24px;
+}
+
+.post-page-content p:first-of-type::first-letter {
+  font-size: 3.2em;
+  font-weight: 600;
+  float: left;
+  line-height: 0.85;
+  padding-right: 8px;
+  padding-top: 4px;
+  color: var(--pencil-red);
+}
+
+.post-page-engagement {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px dashed var(--hairline-strong);
+}
+
+.post-page-like {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: 1.5px solid var(--hairline-strong);
+  border-radius: 100px;
+  padding: 8px 18px;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  transition: all 0.15s var(--ease);
+}
+
+.post-page-like:hover {
+  border-color: var(--pencil-red);
+  color: var(--pencil-red);
+}
+
+.post-page-like.liked {
+  background: var(--pencil-red);
+  border-color: var(--pencil-red);
+  color: var(--paper);
+}
+
+.post-page-like-icon {
+  font-size: 16px;
+}
+
+@media (max-width: 600px) {
+  .post-page-title {
+    font-size: 30px;
+  }
+  .post-page-content {
+    font-size: 17px;
+  }
+}

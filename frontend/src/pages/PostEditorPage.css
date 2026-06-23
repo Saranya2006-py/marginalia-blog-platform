@@ -1,0 +1,38 @@
+.post-editor {
+  padding: 48px 0 80px;
+  max-width: 700px;
+}
+
+.post-editor-title {
+  font-size: 36px;
+  margin: 6px 0 32px;
+}
+
+.post-editor textarea {
+  font-size: 16px;
+  line-height: 1.6;
+  resize: vertical;
+  font-family: var(--font-body);
+}
+
+.post-editor-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px dashed var(--hairline-strong);
+}
+
+@media (max-width: 600px) {
+  .post-editor-title {
+    font-size: 28px;
+  }
+  .post-editor-actions {
+    flex-direction: column-reverse;
+  }
+  .post-editor-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
